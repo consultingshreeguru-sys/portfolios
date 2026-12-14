@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komal Jawale | Portfolio</title>
+<style>
+  :root { --bg:#fff; --fg:#1a1a1a; --muted:#666; --accent:#2563eb; --card:#f5f6f8; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#eee; --muted:#9aa; --accent:#6ea8ff; --card:#1b1b1b; } }
+  body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+  h1 { margin:0; font-size: 2.2rem; } .headline { color:var(--muted); font-size:1.15rem; margin:4px 0 12px; }
+  h2 { border-bottom:1px solid var(--card); padding-bottom:6px; margin-top:36px; }
+  h3 { margin:0; font-size:1.05rem; } small { color:var(--muted); }
+  a { color:var(--accent); } .meta a, .meta span { margin-right:14px; }
+  .chip { display:inline-block; background:var(--card); padding:3px 10px; border-radius:999px; margin:0 6px 6px 0; font-size:.9rem; }
+  .item { margin: 14px 0; }
+</style></head>
+<body><main>
+  <h1>Komal Jawale</h1>
+  <div class="headline"></div>
+  <div class="meta"><span>Pune, India</span><a href="https://linkedin.com/in/komal-jawale-248823282" rel="noopener">LinkedIn</a><a href="https://github.com/komaljawale-hub" rel="noopener">GitHub</a></div>
+  <section><h2>About</h2><p>Electronics and Telecommunication Engineering student building backend and AI/ML projects in Java, Spring Boot and Python. Targeting Software Developer, Web Developer and AI/ML Engineer roles.</p></section>
+  <section><h2>Skills</h2><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">OOP</span><span class="chip">MVC</span><span class="chip">Multithreading and Concurrency</span><span class="chip">ACID Transactions</span><span class="chip">Idempotency</span><span class="chip">Generative AI</span><span class="chip">Large Language Models</span><span class="chip">Transformers</span><span class="chip">NLP</span><span class="chip">Computer Vision</span><span class="chip">Embeddings</span><span class="chip">LoRA</span><span class="chip">Model Fine-Tuning</span><span class="chip">Prompt Engineering</span><span class="chip">Model Evaluation</span><span class="chip">PyTorch</span><span class="chip">Hugging Face Transformers</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">Spring Boot</span><span class="chip">Spring Data JPA</span><span class="chip">REST APIs</span><span class="chip">JUnit 5</span><span class="chip">MySQL</span><span class="chip">H2</span><span class="chip">JDBC</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Gradio</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Maven</span><span class="chip">Postman</span><span class="chip">IntelliJ IDEA</span><span class="chip">VS Code</span></section>
+  <section><h2>Experience</h2><div class="item"><h3>Web Development Intern · ApexPlanet Software Pvt. Ltd.</h3>
+      <small>Aug 2025 – Oct 2025</small><p>Built five front-end tasks in HTML, CSS and JavaScript, including a responsive layout using Flexbox, Grid and media queries.
+Built a to-do app and a product catalogue that save data inlocalStorage, so tasks and cart items remain after a page reload.
+Built a pizza ordering page with tabbed navigation, price sorting, a cart with totals, and a checkout form.
+Used Git and GitHub for version control and Chrome DevTools to debug frontend issues.</p></div></section>
+  <section><h2>Education</h2><div class="item"><h3>B.E. in Electronics and Telecommunication Engineering</h3><small>Modern Education Society’s Wadia College of Engineering, Pune · 2023 – 2027 · CGPA: 8.60</small></div></section>
+  <section><h2>Projects</h2><div class="item"><h3><a href="https://github.com/komaljawale-hub/UPI_Without_Internet" rel="noopener">UPI Offline Mesh Payment System</a></h3>
+      <p>Built a Spring Boot backend for offline payments that relays encrypted transactions through simulated mesh devices and settles them once a bridge node reaches the internet.
+Secured payments with hybrid encryption (RSA-OAEP with AES-256-GCM); any tampered packet is rejected.
+Prevented duplicate payments with an atomic idempotency check (ConcurrentHashMap.putIfAbsent), verified by a three-thread concurrency test.
+Settled payments in a single transaction with optimistic locking (JPA@Version), and rejected packets older than 24 hours.</p></div><div class="item"><h3><a href="https://github.com/komaljawale-hub/customer-support-ai" rel="noopener">Customer Support AI (Fine-Tuned Small Language Model)</a></h3>
+      <p>Fine-tuned a 0.5B instruction model with LoRA on 4,000 banking support conversations.
+Raised ROUGE-L from 0.16 to 0.36 over the base model on 50 held-out examples.
+Built the data pipeline that filtered 200,000 messages to 88,914 examples, and trained on 4,000 of them, and a Gradio app to generate replies.</p></div><div class="item"><h3><a href="https://github.com/komaljawale-hub/fashion-product-intelligence" rel="noopener">Fashion Product Intelligence System</a></h3>
+      <p>Built CLIP-based product search over 3,000 fashion images, supporting visual search and natural-language queries such as “white sports sneakers”.
+Added outfit recommendations (category rules ranked by CLIP similarity) and duplicate detection (similarity≥ 0.92 clustering).</p></div></section>
+</main></body></html>
