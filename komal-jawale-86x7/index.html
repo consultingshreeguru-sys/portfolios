@@ -4,21 +4,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Komal Jawale | Portfolio</title>
 <style>
-  :root { --bg:#fff; --fg:#1a1a1a; --muted:#666; --accent:#2563eb; --card:#f5f6f8; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#eee; --muted:#9aa; --accent:#6ea8ff; --card:#1b1b1b; } }
-  body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
-  h1 { margin:0; font-size: 2.2rem; } .headline { color:var(--muted); font-size:1.15rem; margin:4px 0 12px; }
-  h2 { border-bottom:1px solid var(--card); padding-bottom:6px; margin-top:36px; }
-  h3 { margin:0; font-size:1.05rem; } small { color:var(--muted); }
-  a { color:var(--accent); } .meta a, .meta span { margin-right:14px; }
-  .chip { display:inline-block; background:var(--card); padding:3px 10px; border-radius:999px; margin:0 6px 6px 0; font-size:.9rem; }
-  .item { margin: 14px 0; }
+*{box-sizing:border-box}
+body{margin:0;line-height:1.6;font-family:var(--font);background:var(--bg);color:var(--fg)}
+main{max-width:780px;margin:0 auto;padding:48px 20px}
+a{color:var(--accent)}
+h1{margin:0}
+.headline{color:var(--muted);font-size:1.15rem;margin:4px 0 12px}
+.meta a,.meta span{margin-right:14px}
+section{margin-top:32px}
+h2{margin:0 0 10px}
+h3{margin:0;font-size:1.05rem}
+small{color:var(--muted)}
+.item{margin:14px 0}
+.item p{margin:4px 0 0}
+.chip{display:inline-block;padding:3px 10px;margin:0 6px 6px 0;font-size:.9rem}
+@media(max-width:600px){main{padding:28px 16px}}
+
+:root{--bg:#f4f3ff;--fg:#1e1b2e;--muted:#5b5875;--accent:#7c3aed;--card:#fff;--font:system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#14121f;--fg:#ece9ff;--muted:#a7a3c4;--accent:#a78bfa;--card:#1e1b2e}}
+header{background:linear-gradient(135deg,#7c3aed,#4f46e5);color:#fff;padding:32px;border-radius:16px}
+header .headline{color:#e9e5ff}
+header a{color:#fff}
+h1{font-size:2.3rem}
+section{background:var(--card);padding:20px 24px;border-radius:14px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h2{font-size:1.05rem;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.chip{background:rgba(124,58,237,.14);color:var(--accent);border-radius:8px}
 </style></head>
-<body><main>
-  <h1>Komal Jawale</h1>
-  <div class="headline"></div>
-  <div class="meta"><span>Pune, India</span><a href="https://linkedin.com/in/komal-jawale-248823282" rel="noopener">LinkedIn</a><a href="https://github.com/komaljawale-hub" rel="noopener">GitHub</a></div>
+<body class="t-modern"><main>
+  <header>
+    <h1>Komal Jawale</h1>
+    <div class="headline"></div>
+    <div class="meta"><span>Pune, India</span><a href="https://linkedin.com/in/komal-jawale-248823282" rel="noopener">LinkedIn</a><a href="https://github.com/komaljawale-hub" rel="noopener">GitHub</a></div>
+  </header>
   <section><h2>About</h2><p>Electronics and Telecommunication Engineering student building backend and AI/ML projects in Java, Spring Boot and Python. Targeting Software Developer, Web Developer and AI/ML Engineer roles.</p></section>
   <section><h2>Skills</h2><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">OOP</span><span class="chip">MVC</span><span class="chip">Multithreading and Concurrency</span><span class="chip">ACID Transactions</span><span class="chip">Idempotency</span><span class="chip">Generative AI</span><span class="chip">Large Language Models</span><span class="chip">Transformers</span><span class="chip">NLP</span><span class="chip">Computer Vision</span><span class="chip">Embeddings</span><span class="chip">LoRA</span><span class="chip">Model Fine-Tuning</span><span class="chip">Prompt Engineering</span><span class="chip">Model Evaluation</span><span class="chip">PyTorch</span><span class="chip">Hugging Face Transformers</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">Spring Boot</span><span class="chip">Spring Data JPA</span><span class="chip">REST APIs</span><span class="chip">JUnit 5</span><span class="chip">MySQL</span><span class="chip">H2</span><span class="chip">JDBC</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Gradio</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Maven</span><span class="chip">Postman</span><span class="chip">IntelliJ IDEA</span><span class="chip">VS Code</span></section>
   <section><h2>Experience</h2><div class="item"><h3>Web Development Intern · ApexPlanet Software Pvt. Ltd.</h3>
